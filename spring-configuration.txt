@@ -1,0 +1,1 @@
+https://start.spring.io/#!type=maven-project&language=java&platformVersion=4.0.3&packaging=jar&configurationFileFormat=properties&jvmVersion=17&groupId=dio.expertostech&artifactId=tutorial-rest-kafka&name=Tutorial%20Rest%20Kafka&description=&packageName=dio.expertostech.tutorial.rest.kafka&dependencies=web,kafka,lombok
